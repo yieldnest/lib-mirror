@@ -1,6 +1,10 @@
 [profile.default]
-src = "contracts"
+src = "defisaver/defisaver-v3-contracts/contracts"
 solc = "0.8.24"
 evm_version = "cancun"
 optimizer = true
 optimizer_runs = 10000
+# Upstream uses both spellings for the Aave V4 helper directory.
+remappings = [
+    "defisaver/defisaver-v3-contracts/contracts/actions/aaveV4/helpers/=defisaver/defisaver-v3-contracts/contracts/actions/aavev4/helpers/",
+]
